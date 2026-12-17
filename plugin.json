@@ -1,0 +1,18 @@
+{
+  "name": "ai-wedding-planner",
+  "displayName": "AI Wedding Planner - Organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks | Lập kế hoạch đám cưới trọn gói từ ngân sách, tiến độ nhà cung cấp đến kịch bản ngày cưới",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-wedding-planner",
+  "homepage": "https://github.com/vbc-official/ai-wedding-planner",
+  "description": "Organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks. Lập kế hoạch đám cưới trọn gói từ ngân sách, tiến độ nhà cung cấp đến kịch bản ngày cưới. Target: Couples, Wedding Organizers / Cô dâu chú rể, Tổ chức sự kiện.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Lập lộ trình chuẩn bị cưới (12-Month Countdown & Timeline): Khi cặp đôi mới đính hôn hoặc còn 3-12 tháng trước ngày cưới và cần phân chia đầu việc theo từng giai đoạn",
+    "Lập & cân đối ngân sách cưới (Budget Allocation & Tracking): Khi cần chia tổng ngân sách thành các hạng mục (nhà hàng, trang phục, chụp ảnh, trang trí, dự phòng) và kiểm soát chi phí phát sinh",
+    "Xây dựng kịch bản ngày cưới (Ceremony & Reception Runbook): Khi cần lịch trình chi tiết cho Lễ Gia Tiên / Rước Dâu truyền thống Việt Nam kết hợp tiệc chiêu đãi hiện đại hoặc lễ cưới phương Tây"
+  ]
+}
