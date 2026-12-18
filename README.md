@@ -55,6 +55,14 @@ Copy `skills/ai-wedding-planner/` into `~/.gemini/config/skills/`, `~/.claude/sk
 - *"Lập & cân đối ngân sách cưới (Budget Allocation & Tracking): Khi cần chia tổng ngân sách thành các hạng mục (nhà hàng, trang phục, chụp ảnh, trang trí, dự phòng) và kiểm soát chi phí phát sinh"*
 - *"Xây dựng kịch bản ngày cưới (Ceremony & Reception Runbook): Khi cần lịch trình chi tiết cho Lễ Gia Tiên / Rước Dâu truyền thống Việt Nam kết hợp tiệc chiêu đãi hiện đại hoặc lễ cưới phương Tây"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks
+- **Target Audience:** Couples, Wedding Organizers
+- **Operating Manual:** See [skills/ai-wedding-planner/SKILL.md](./skills/ai-wedding-planner/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-wedding-planner to organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks."*
+
 ---
 
 ## License / Giấy phép

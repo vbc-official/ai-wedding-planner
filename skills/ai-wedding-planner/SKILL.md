@@ -1,7 +1,7 @@
 ---
 name: ai-wedding-planner
 description: >-
-  Use when applying AI Wedding Planner: Organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks. | Lập kế hoạch đám cưới trọn gói từ ngân sách, tiến độ nhà cung cấp đến kịch bản ngày cưới.
+  Use when you need to organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks | Kích hoạt khi cần lập kế hoạch đám cưới trọn gói từ ngân sách, tiến độ nhà cung cấp đến kịch bản ngày cưới.
 ---
 
 # AI Wedding Planner
