@@ -1,12 +1,7 @@
 ---
 name: ai-wedding-planner
-description: "Organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks. | Lập kế hoạch đám cưới trọn gói từ ngân sách, tiến độ nhà cung cấp đến kịch bản ngày cưới."
-metadata:
-  title: "AI Wedding Planner"
-  group: "Global Bilingual"
-  target_users: "Couples, Wedding Organizers / Cô dâu chú rể, Tổ chức sự kiện"
-  menu_categories: ["Lifestyle"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Wedding Planner: Organize end-to-end wedding timelines, vendor budgets, seating/checklist trackers, and ceremony runbooks. | Lập kế hoạch đám cưới trọn gói từ ngân sách, tiến độ nhà cung cấp đến kịch bản ngày cưới.
 ---
 
 # AI Wedding Planner
